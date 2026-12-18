@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Integrity Gate — Signed merge evidence</title>
+<meta name="description" content="Signed GitHub merge evidence for Arabic software companies. Trusted CI plus independent human approval on the exact PR revision, with a bilingual Arabic/English report.">
+<style>
+:root{--bg:#070b12;--panel:#0d1420;--panel2:#111b2b;--text:#eef4ff;--muted:#9fb0c7;--accent:#35d0a5;--accent2:#5aa9ff;--warn:#ffb454;--bad:#ff6b6b;--line:#1e2c42}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(1000px 500px at 80% -10%,#123524 0,transparent 55%),radial-gradient(900px 500px at 10% 0,#102a4d 0,transparent 50%),var(--bg);color:var(--text);line-height:1.6}
+[dir=rtl] body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;background:rgba(7,11,18,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:5}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:16px}
+.logo{font-weight:800;letter-spacing:.2px}.logo span{color:var(--accent)}
+.toggle{display:flex;gap:8px}.toggle button{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:7px 14px;cursor:pointer;font-weight:700}
+.toggle button.active{background:var(--accent);color:#04241a;border-color:var(--accent)}
+.hero{padding:76px 0 52px}.badge{display:inline-block;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 12px;color:var(--muted);font-size:14px}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:20px 0 16px;max-width:900px}
+h1 em{color:var(--accent);font-style:normal}.sub{font-size:20px;color:var(--muted);max-width:820px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:13px 20px;border-radius:12px;font-weight:800;text-decoration:none}
+.btn.primary{background:var(--accent);color:#04241a}.btn.ghost{border:1px solid var(--line);color:var(--text);background:var(--panel)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:28px 0}
+.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{margin-top:0}.muted{color:var(--muted)}section{padding:42px 0}h2{font-size:34px;margin:0 0 10px}
+.verdicts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.verdict{border-radius:16px;padding:18px;border:1px solid var(--line);background:var(--panel)}
+.allow{border-color:#14532d}.pending{border-color:#7c4a03}.blocked{border-color:#7f1d1d}
+.tag{font-weight:900;letter-spacing:.06em;text-transform:uppercase;font-size:13px}.allow .tag{color:var(--accent)}.pending .tag{color:var(--warn)}.blocked .tag{color:var(--bad)}
+.price{font-size:40px;font-weight:900}.price small{font-size:16px;color:var(--muted)}
+ul{padding-inline-start:20px}footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted)}
+code{background:#0a1220;border:1px solid var(--line);border-radius:8px;padding:2px 7px}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<div class="logo">Agent <span>Integrity</span> Gate</div>
+<div class="toggle"><button id="btn-en" class="active" onclick="setLang('en')">English</button><button id="btn-ar" onclick="setLang('ar')">العربية</button></div>
+</div></header>
+
+<main class="wrap">
+<div class="hero">
+<span class="badge" data-en="Observe-first pilot · Built for Arabic software companies" data-ar="طيّار مراقبة أولاً · مبني لشركات البرمجة العربية"></span>
+<h1 data-en="Who approved this change? Prove it in one signed receipt." data-ar="مين اعتمد هالتغيير؟ اثبته بإيصال موقّع واحد."></h1>
+<p class="sub" data-en="Agent Integrity Gate checks trusted CI evidence and independent human approval on the exact pull-request revision, then writes a signed JSON receipt and a short bilingual Arabic/English report your client or auditor can verify." data-ar="بوابة سلامة الوكيل تتحقق من دليل CI موثوق وموافقة بشرية مستقلة على نسخة طلب الدمج نفسها، وبعدها تكتب إيصال JSON موقّعاً وتقريراً قصيراً بالعربية والإنجليزية يقدر عميلك أو المدقق يتحقق منه."></p>
+<div class="cta">
+<a class="btn primary" href="mailto:MohEdwa1234@gmail.com?subject=Free%20merge%20evidence%20report" data-en="Get a free evidence report" data-ar="اطلب تقرير أدلة مجاني"></a>
+<a class="btn ghost" href="#how" data-en="See how it works" data-ar="شوف كيف بيشتغل"></a>
+</div>
+</div>
+
+<section id="how">
+<h2 data-en="How it works" data-ar="كيف بيشتغل"></h2>
+<p class="muted" data-en="No dashboard. No new scanner. No storing your source code. It observes first and never changes your merge rules by itself." data-ar="بدون لوحة تحكم. بدون ماسح جديد. بدون تخزين كودك. بيراقب أولاً وما بيغيّر قواعد الدمج عندك لحاله."></p>
+<div class="grid">
+<div class="card"><h3 data-en="1 · Trusted CI" data-ar="1 · CI موثوق"></h3><p class="muted" data-en="One configured CI check from a pinned GitHub App, on the exact head revision." data-ar="فحص CI واحد مضبوط من تطبيق GitHub موثوق، على نسخة الكود نفسها بالضبط."></p></div>
+<div class="card"><h3 data-en="2 · Independent approval" data-ar="2 · موافقة مستقلة"></h3><p class="muted" data-en="At least one eligible human approval, never the author and never a bot, for that same revision." data-ar="موافقة بشرية مؤهلة واحدة على الأقل، مش المؤلف ومش بوت، على النسخة نفسها."></p></div>
+<div class="card"><h3 data-en="3 · Signed receipt" data-ar="3 · إيصال موقّع"></h3><p class="muted" data-en="An Ed25519 signed receipt and bilingual report in your storage. Change one character and verification fails." data-ar="إيصال موقّع Ed25519 وتقرير بالعربية والإنجليزية بتخزينك. غيّر حرفاً واحداً ويفشل التحقق."></p></div>
+</div>
+<div class="verdicts">
+<div class="verdict allow"><div class="tag" data-en="Allowed" data-ar="مسموح"></div><p class="muted" data-en="CI and independent approval match the exact revision." data-ar="الفحص والموافقة المستقلة مطابقان للنسخة نفسها."></p></div>
+<div class="verdict pending"><div class="tag" data-en="Pending" data-ar="معلّق"></div><p class="muted" data-en="Evidence is missing or stale. The reason is stated, never silent." data-ar="الدليل ناقص أو قديم. السبب مكتوب، مش صمت."></p></div>
+<div class="verdict blocked"><div class="tag" data-en="Blocked" data-ar="محظور"></div><p class="muted" data-en="Evidence failed or contradicts itself. Non-passing, with the reason." data-ar="الدليل فشل أو تعارض مع نفسه. غير ناجح، مع السبب."></p></div>
+</div>
+</section>
+
+<section>
+<h2 data-en="Built to grow into agent integrity" data-ar="مبني ليكبر لسلامة الوكيل كاملة"></h2>
+<p class="muted" data-en="Phase 1 is the merge-evidence wedge. The signed evidence log already reserves Phase 2 and 3 event types, defensive only and inside the consenting client environment." data-ar="المرحلة الأولى هي إسفين أدلة الدمج. سجل الأدلة الموقّع حاجز من اليوم أنواع أحداث المرحلتين الثانية والثالثة، دفاعياً فقط وداخل بيئة العميل الموافق."></p>
+<div class="grid">
+<div class="card"><h3 data-en="Phase 2 · Agent memory and actions" data-ar="المرحلة 2 · ذاكرة الوكيل وأفعاله"></h3><p class="muted" data-en="Signed agent-action and memory-write attestation, quarantine, session isolation, key revocation, memory rollback, and a kill switch. Starts after the first paid pilot." data-ar="إثبات موقّع لأفعال الوكيل وكتابة ذاكرته، حجر، عزل جلسات، إلغاء مفاتيح، تراجع ذاكرة، ومفتاح إيقاف. تبدأ بعد أول طيّار مدفوع."></p></div>
+<div class="card"><h3 data-en="Phase 3 · Ghost, traps, last line" data-ar="المرحلة 3 · الشبح والتلغيم والخط الأخير"></h3><p class="muted" data-en="Decoy memory, tools and credentials that alert and quarantine when touched, camouflage data, exfiltration blocking, and customer-policy cryptographic deletion so a breached server yields nothing." data-ar="ذاكرة وأدوات ومفاتيح وهمية بتنبّه وبتحجر أول ما تنلمس، بيانات تمويه، منع تسريب، وتدمير تشفيري بسياسة العميل حتى الخادم المخترق ما يطلّع إشي."></p></div>
+<div class="card"><h3 data-en="Honest limits" data-ar="حدود صادقة"></h3><p class="muted" data-en="This is a pilot candidate, not a compliance certificate and not proof code is safe. The signature proves who attested and that the receipt did not change." data-ar="هاي نسخة مرشحة لطيّار، مش شهادة امتثال ومش إثبات إن الكود آمن. التوقيع يثبت مين أقرّ وإن الإيصال ما تغيّر."></p></div>
+</div>
+</section>
+
+<section>
+<h2 data-en="Start with proof, not promises" data-ar="ابدأ بالإثبات، مش بالوعود"></h2>
+<div class="grid">
+<div class="card"><h3 data-en="Free evidence report" data-ar="تقرير أدلة مجاني"></h3><div class="price">$0</div><p class="muted" data-en="First 10 pull requests. See where your evidence is strong and where it is missing." data-ar="أول 10 طلبات دمج. شوف وين دليلك قوي ووين ناقص."></p></div>
+<div class="card"><h3 data-en="Paid pilot" data-ar="طيّار مدفوع"></h3><div class="price">$300–500 <small data-en="setup test price" data-ar="سعر إعداد للاختبار"></small></div><p class="muted" data-en="One repository, two weeks, observe-first, with a bilingual evidence report for your client or auditor." data-ar="ريبو واحد، أسبوعين، مراقبة أولاً، مع تقرير أدلة بالعربية والإنجليزية لعميلك أو المدقق."></p></div>
+<div class="card"><h3 data-en="Auditor partners" data-ar="شركاء مدققون"></h3><div class="price">30%</div><p class="muted" data-en="Referral commission on referred client payments for the first 12 months, paid monthly." data-ar="عمولة إحالة من مدفوعات العميل المحال خلال أول 12 شهراً، تُدفع شهرياً."></p></div>
+</div>
+<div class="cta"><a class="btn primary" href="mailto:MohEdwa1234@gmail.com?subject=Agent%20Integrity%20Gate%20pilot" data-en="Book a 15-minute live demo" data-ar="احجز عرضاً حياً 15 دقيقة"></a></div>
+</section>
+</main>
+
+<footer><div class="wrap">
+<span data-en="Agent Integrity Gate · Private proprietary software · Repository documentation in English · Website in Arabic and English" data-ar="بوابة سلامة الوكيل · برمجيات خاصة احتكارية · توثيق المستودع بالإنجليزية · الموقع بالعربية والإنجليزية"></span>
+</div></footer>
+
+<script>
+function setLang(lang){
+  document.documentElement.lang=lang;
+  document.documentElement.dir=(lang==='ar'?'rtl':'ltr');
+  document.querySelectorAll('[data-en]').forEach(el=>{el.textContent=el.dataset[lang];});
+  document.getElementById('btn-en').classList.toggle('active',lang==='en');
+  document.getElementById('btn-ar').classList.toggle('active',lang==='ar');
+  document.title=(lang==='ar'?'بوابة سلامة الوكيل — أدلة دمج موقعة':'Agent Integrity Gate — Signed merge evidence');
+  try{localStorage.setItem('aig-lang',lang);}catch(e){}
+}
+setLang((function(){try{return localStorage.getItem('aig-lang')||'en';}catch(e){return 'en';}})());
+</script>
+</body>
+</html>
